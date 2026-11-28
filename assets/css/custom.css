@@ -435,6 +435,12 @@ html.dark .hero-shell {
   display: flex;
   justify-content: center;
 }
+.hero-links .icon { width: 1.8rem; height: 1.8rem; }
+.hero-links .icon svg { width: 100%; height: 100%; }
+/* Tailwind's min-h-11/min-w-11 aren't in Blowfish's compiled CSS, so set the 44px tap target here. */
+.hero-links a,
+.site-footer-socials a,
+.contact-socials a { min-width: 2.75rem; min-height: 2.75rem; }
 .demo-reel {
   width: min(100%, 52rem);
   margin: 2rem auto 0;
